@@ -4,7 +4,22 @@
 "login": "jdduke24",
 "name": "jdduke24"
 },
-"decisions": [],
+"decisions": [
+{
+"SHA": "",
+"comments": "",
+"compactRefText": "Brownstein, 2023",
+"decision": "INCLUDED",
+"defaultSortOrder": 0,
+"name": "Phylogeny of lampreys using BEAST (Brownstein, 2023)",
+"ot:focalCladeOTTTaxonName": "Petromyzontiformes",
+"ot:studyPublication": "https://doi.org/10.1016/j.cub.2022.12.018",
+"ot:studyPublicationReference": "Brownstein, C. D., & Near, T. J. (2023). Phylogenetics and the Cenozoic radiation of lampreys. Current Biology, 33(2), 397-404.e3. https://doi.org/10.1016/j.cub.2022.12.018\n",
+"ot:studyYear": 2023,
+"studyID": "ot_3188",
+"treeID": "tree1"
+}
+],
 "description": "",
 "name": "Lamprey trees",
 "queries": []
