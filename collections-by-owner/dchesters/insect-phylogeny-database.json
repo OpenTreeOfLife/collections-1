@@ -4548,6 +4548,14 @@
 "name": "Fig. 1, BI (Li, 2015)",
 "studyID": "ot_3334",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 48, MP (ZARAGOZA-CABALLERO, 2015)",
+"studyID": "ot_3335",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
