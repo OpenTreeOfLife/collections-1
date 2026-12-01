@@ -4540,6 +4540,14 @@
 "name": "Fig. 1, MP (LEVKANICOVA, 2009)",
 "studyID": "ot_3333",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI (Li, 2015)",
+"studyID": "ot_3334",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
