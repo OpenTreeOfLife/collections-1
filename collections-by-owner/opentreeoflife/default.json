@@ -14481,6 +14481,14 @@
 "name": "Fig. 48, MP",
 "studyID": "ot_3335",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Vega-Badillo, V., Zaragoza-Caballero, S., Ochoterena-Booth, H., & Morrone, J. J. (2021). Phylogenetic analysis and evolutionary morphology of wings in the genus Cenophengus LeConte, 1881 (Coleoptera: Phengodidae: Mastinocerinae) based on morphological characters. Zoologischer Anzeiger, 293, 168\u2013181. https://doi.org/10.1016/j.jcz.2021.06.007\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, MP",
+"studyID": "ot_3336",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
