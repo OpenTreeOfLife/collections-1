@@ -4,7 +4,36 @@
 "login": "jdduke24",
 "name": "jdduke24"
 },
-"decisions": [],
+"decisions": [
+{
+"SHA": "",
+"comments": "",
+"compactRefText": "Brownstein, 2023",
+"decision": "INCLUDED",
+"defaultSortOrder": 0,
+"name": "lungfish12SUM.tree (Brownstein, 2023)",
+"ot:focalCladeOTTTaxonName": "Dipnoi",
+"ot:studyPublication": "https://doi.org/10.1111/jbi.14609",
+"ot:studyPublicationReference": "Brownstein, C. D., Harrington, R. C., & Near, T. J. (2023). The biogeography of extant lungfishes traces the breakup of Gondwana. Journal of Biogeography, 50(7), 1191\u20131198. Portico. https://doi.org/10.1111/jbi.14609\n",
+"ot:studyYear": 2023,
+"studyID": "ot_3236",
+"treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"compactRefText": "Tagliacollo, 2024",
+"decision": "INCLUDED",
+"defaultSortOrder": 1,
+"name": "time_tree_sp.tre (Tagliacollo, 2024)",
+"ot:focalCladeOTTTaxonName": "Euteleostomi",
+"ot:studyPublication": "https://doi.org/10.3389/fbinf.2024.1433995",
+"ot:studyPublicationReference": "Tagliacollo, V. A., Tan, M., Reis, R. E., Gaia, R., Carrijo, V., Ranuzi, M., Craig, J. M., & Albert, J. S. (2024). Time-calibrated phylogeny of neotropical freshwater fishes. Frontiers in Bioinformatics, 4. https://doi.org/10.3389/fbinf.2024.1433995\n",
+"ot:studyYear": 2024,
+"studyID": "ot_3067",
+"treeID": "tree1"
+}
+],
 "description": "",
 "name": "Lungfish trees",
 "queries": []
