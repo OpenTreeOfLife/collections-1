@@ -4532,6 +4532,14 @@
 "name": "Fig. S917, BI (Motyka, 2021)",
 "studyID": "ot_3332",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 1, MP (LEVKANICOVA, 2009)",
+"studyID": "ot_3333",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
