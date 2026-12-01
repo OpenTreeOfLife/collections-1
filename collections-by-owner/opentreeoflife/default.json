@@ -14473,6 +14473,14 @@
 "name": "Fig. 1, BI",
 "studyID": "ot_3334",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from ZARAGOZA-CABALLERO, S., & ZURITA-GARC\u00cdA, M. L. (2015). A preliminary study on the phylogeny of the family Phengodidae\u00a0(Insecta: Coleoptera). Zootaxa, 3947(4). https://doi.org/10.11646/zootaxa.3947.4.4\n",
+"decision": "INCLUDED",
+"name": "Fig. 48, MP",
+"studyID": "ot_3335",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
