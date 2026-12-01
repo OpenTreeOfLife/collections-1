@@ -14449,6 +14449,14 @@
 "name": "Fig. 3A, ML",
 "studyID": "ot_3331",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Motyka, M., Kusy, D., Masek, M., Bocek, M., Li, Y., Bilkova, R., Kapit\u00e1n, J., Yagi, T., & Bocak, L. (2021). Conspicuousness, phylogenetic structure, and origins of M\u00fcllerian mimicry in 4000 lycid beetles from all zoogeographic regions. Scientific Reports, 11(1). https://doi.org/10.1038/s41598-021-85567-x\n",
+"decision": "INCLUDED",
+"name": "Fig. S917, BI",
+"studyID": "ot_3332",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
