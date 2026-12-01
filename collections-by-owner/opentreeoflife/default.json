@@ -14457,6 +14457,14 @@
 "name": "Fig. S917, BI",
 "studyID": "ot_3332",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from LEVKANICOVA, Z., & BOCAK, L. (2009). Identification of net\u2010winged beetle larvae (Coleoptera: Lycidae) using three mtDNA fragments: a comparison of their utility. Systematic Entomology, 34(2), 210\u2013221. Portico. https://doi.org/10.1111/j.1365-3113.2008.00457.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, MP",
+"studyID": "ot_3333",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
