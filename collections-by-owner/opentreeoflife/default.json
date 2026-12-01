@@ -14465,6 +14465,14 @@
 "name": "Fig. 1, MP",
 "studyID": "ot_3333",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Li, Y., Bocak, L., & Pang, H. (2015). Molecular phylogeny of <i><scp>M</scp>acrolycus</i> (<scp>C</scp>oleoptera: <scp>L</scp>ycidae) with description of new species from <scp>C</scp>hina. Entomological Science, 18(3), 319\u2013329. Portico. https://doi.org/10.1111/ens.12133\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI",
+"studyID": "ot_3334",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
