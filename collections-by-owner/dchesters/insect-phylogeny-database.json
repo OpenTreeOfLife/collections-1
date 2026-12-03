@@ -4572,6 +4572,14 @@
 "name": "Fig. 50, MP (Verd\u00fa, 2004)",
 "studyID": "ot_3342",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI (Sabatinelli, 2020)",
+"studyID": "ot_3343",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
