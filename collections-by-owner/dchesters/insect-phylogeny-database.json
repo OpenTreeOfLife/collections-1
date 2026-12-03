@@ -4564,6 +4564,14 @@
 "name": "Fig. 4, MP (Vega-Badillo, 2021)",
 "studyID": "ot_3336",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 50, MP (Verd\u00fa, 2004)",
+"studyID": "ot_3342",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
