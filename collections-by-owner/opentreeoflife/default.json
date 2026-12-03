@@ -14521,6 +14521,14 @@
 "name": "Fig. 3",
 "studyID": "ot_3345",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Jimenez-Ferbans, L., & Reyes-Castillo, P. (2015). Phylogeny and Taxonomy of Paxillus MacLeay and Passipassalus Reyes-Castillo and Fonseca (Coleoptera: Passalidae: Passalini), with the Description of New Species. Annals of the Entomological Society of America, 108(3), 415\u2013434. https://doi.org/10.1093/aesa/sav019\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, MP",
+"studyID": "ot_3346",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
