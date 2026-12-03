@@ -4580,6 +4580,14 @@
 "name": "Fig. 2, BI (Sabatinelli, 2020)",
 "studyID": "ot_3343",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI (Kim, 2015)",
+"studyID": "ot_3344",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
