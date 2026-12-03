@@ -14489,6 +14489,14 @@
 "name": "Fig. 4, MP",
 "studyID": "ot_3336",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Verd\u00fa, J. R., Galante, E., Lumaret, J.-P., & Cabrero\u2010Sa\u00f1udo, F. J. (2004). Phylogenetic analysis of Geotrupidae (Coleoptera, Scarabaeoidea) based on larvae. Systematic Entomology, 29(4), 509\u2013523. Portico. https://doi.org/10.1111/j.0307-6970.2004.00256.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 50, MP",
+"studyID": "ot_3342",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
