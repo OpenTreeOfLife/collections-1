@@ -14513,6 +14513,14 @@
 "name": "Fig. 1, BI",
 "studyID": "ot_3344",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Zhu, X. L., Yuan, J. J., Zhou, L. Y., Bartolozzi, L., & Wan, X. (2023). Molecular phylogeny and historical biogeography of Cyclommatus stag beetles (Coleoptera: Lucanidae): Insights into their evolution and diversification in tropical and subtropical Asia. Frontiers in Ecology and Evolution, 11. https://doi.org/10.3389/fevo.2023.974315\n",
+"decision": "INCLUDED",
+"name": "Fig. 3",
+"studyID": "ot_3345",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
