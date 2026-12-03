@@ -14505,6 +14505,14 @@
 "name": "Fig. 2, BI",
 "studyID": "ot_3343",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Kim, S. I., & Farrell, B. D. (2015). Phylogeny of world stag beetles (Coleoptera: Lucanidae) reveals a Gondwanan origin of Darwin\u2019s stag beetle. Molecular Phylogenetics and Evolution, 86, 35\u201348. https://doi.org/10.1016/j.ympev.2015.02.015\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI",
+"studyID": "ot_3344",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
