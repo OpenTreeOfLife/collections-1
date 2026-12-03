@@ -4596,6 +4596,14 @@
 "name": "Fig. 3 (Zhu, 2023)",
 "studyID": "ot_3345",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 4, MP (Jimenez-Ferbans, 2015)",
+"studyID": "ot_3346",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
