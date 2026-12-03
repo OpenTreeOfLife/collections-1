@@ -14497,6 +14497,14 @@
 "name": "Fig. 50, MP",
 "studyID": "ot_3342",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Sabatinelli, G., Eberle, J., Fabrizi, S., & Ahrens, D. (2020). A molecular phylogeny of Glaphyridae (Coleoptera: Scarabaeoidea): evolution of pollination and association with \u2018Poppy guild\u2019 flowers. Systematic Entomology, 45(4), 838\u2013848. Portico. https://doi.org/10.1111/syen.12429\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI",
+"studyID": "ot_3343",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
