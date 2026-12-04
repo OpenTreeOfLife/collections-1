@@ -14537,6 +14537,14 @@
 "name": "Fig. 4, ML",
 "studyID": "ot_3353",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from \u0160\u00edpek, P., Fabrizi, S., Eberle, J., & Ahrens, D. (2016). A molecular phylogeny of rose chafers (Coleoptera: Scarabaeidae: Cetoniinae) reveals a complex and concerted morphological evolution related to their flight mode. Molecular Phylogenetics and Evolution, 101, 163\u2013175. https://doi.org/10.1016/j.ympev.2016.05.012\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, BI",
+"studyID": "ot_3354",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
