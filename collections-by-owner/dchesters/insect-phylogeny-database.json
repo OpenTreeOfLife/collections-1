@@ -4628,6 +4628,14 @@
 "name": "Fig. 1, BI (Kim, 2016)",
 "studyID": "ot_3355",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 7A, MP (V\u00e5rdal, 2010)",
+"studyID": "ot_3356",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
