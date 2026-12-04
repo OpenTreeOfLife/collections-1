@@ -14553,6 +14553,14 @@
 "name": "Fig. 1, BI",
 "studyID": "ot_3355",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from JAMESON, M. L., MIC\u00d3, E., & GALANTE, E. (2007). Evolution and phylogeny of the scarab subtribe Anisopliina (Coleoptera: Scarabaeidae: Rutelinae: Anomalini). Systematic Entomology, 32(3), 429\u2013449. Portico. https://doi.org/10.1111/j.1365-3113.2006.00380.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, MP",
+"studyID": "ot_3357",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
