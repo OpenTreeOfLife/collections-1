@@ -4612,6 +4612,14 @@
 "name": "Fig. 4, ML (Guo, 2022)",
 "studyID": "ot_3353",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 4, BI (\u0160\u00edpek, 2016)",
+"studyID": "ot_3354",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
