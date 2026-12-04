@@ -14529,6 +14529,14 @@
 "name": "Fig. 4, MP",
 "studyID": "ot_3346",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Guo, S., Lin, X., & Song, N. (2022). Mitochondrial phylogenomics reveals deep relationships of scarab beetles (Coleoptera, Scarabaeidae). Plos One, 17(12), e0278820. https://doi.org/10.1371/journal.pone.0278820\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, ML",
+"studyID": "ot_3353",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
