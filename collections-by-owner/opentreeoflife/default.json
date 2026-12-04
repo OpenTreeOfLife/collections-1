@@ -14545,6 +14545,14 @@
 "name": "Fig. 4, BI",
 "studyID": "ot_3354",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Kim, M. J., Jeong, S. Y., Jeong, J.-C., Kim, S.-S., & Kim, I. (2016). Complete mitochondrial genome of the endangered flower chafer\n                    <i>Osmoderma opicum</i>\n                    (Coleoptera: Scarabaeidae). Mitochondrial DNA Part B, 1(1), 148\u2013149. https://doi.org/10.1080/23802359.2016.1144104\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI",
+"studyID": "ot_3355",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
