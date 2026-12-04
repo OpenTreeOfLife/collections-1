@@ -4636,6 +4636,14 @@
 "name": "Fig. 7A, MP (V\u00e5rdal, 2010)",
 "studyID": "ot_3356",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 4, MP (JAMESON, 2007)",
+"studyID": "ot_3357",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
