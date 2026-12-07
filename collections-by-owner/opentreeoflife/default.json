@@ -14561,6 +14561,14 @@
 "name": "Fig. 4, MP",
 "studyID": "ot_3357",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Bradshaw, A. J., Ram\u00edrez-Cruz, V., Awan, A. R., Furci, G., Guzm\u00e1n-D\u00e1valos, L., & Dentinger, B. T. M. (2024). Phylogenomics of the psychoactive mushroom genus\n                    <i>Psilocybe</i>\n                    and evolution of the psilocybin biosynthetic gene cluster. Proceedings of the National Academy of Sciences, 121(3). https://doi.org/10.1073/pnas.2311245121\n",
+"decision": "INCLUDED",
+"name": "psilocybe_only_2983_concat_rooted ML (tree2)",
+"studyID": "ot_3365",
+"treeID": "tree2"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
