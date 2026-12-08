@@ -40,6 +40,7 @@
 "decision": "INCLUDED",
 "defaultSortOrder": 2,
 "name": "Figure 4 (Tsang, 2022)",
+"ot:focalCladeOTTTaxonName": "Thoracotremata",
 "ot:studyPublication": "https://doi.org/10.1016/j.ympev.2022.107596",
 "ot:studyPublicationReference": "Tsang, C. T. T., Schubart, C. D., Chu, K. H., Ng, P. K. L., & Tsang, L. M. (2022). Molecular phylogeny of Thoracotremata crabs (Decapoda, Brachyura): Toward adopting monophyletic superfamilies, invasion history into terrestrial habitats and multiple origins of symbiosis. Molecular Phylogenetics and Evolution, 177, 107596. https://doi.org/10.1016/j.ympev.2022.107596\n",
 "ot:studyYear": 2022,
@@ -731,20 +732,6 @@
 "ot:studyYear": 2007,
 "studyID": "pg_1796",
 "treeID": "tree6514"
-},
-{
-"SHA": "",
-"comments": "",
-"compactRefText": "Davis, 2018",
-"decision": "INCLUDED",
-"defaultSortOrder": 52,
-"name": "42003_2018_18_MOESM6_ESM.txt (Davis, 2018)",
-"ot:focalCladeOTTTaxonName": "Pleocyemata",
-"ot:studyPublication": "https://doi.org/10.1038/s42003-018-0018-6",
-"ot:studyPublicationReference": "Davis, K. E., De Grave, S., Delmer, C., & Wills, M. A. (2018). Freshwater transitions and symbioses shaped the evolution and extant diversity of caridean shrimps. Communications Biology, 1(1). https://doi.org/10.1038/s42003-018-0018-6\n",
-"ot:studyYear": 2018,
-"studyID": "ot_3234",
-"treeID": "tree1"
 }
 ],
 "description": "True crabs and shrimps (Brachyura and Caridea)",
