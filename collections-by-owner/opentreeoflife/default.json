@@ -14569,6 +14569,14 @@
 "name": "psilocybe_only_2983_concat_rooted ML (tree2)",
 "studyID": "ot_3365",
 "treeID": "tree2"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Tsang, C. T. T., Schubart, C. D., Chu, K. H., Ng, P. K. L., & Tsang, L. M. (2022). Molecular phylogeny of Thoracotremata crabs (Decapoda, Brachyura): Toward adopting monophyletic superfamilies, invasion history into terrestrial habitats and multiple origins of symbiosis. Molecular Phylogenetics and Evolution, 177, 107596. https://doi.org/10.1016/j.ympev.2022.107596\n",
+"decision": "INCLUDED",
+"name": "Figure 4",
+"studyID": "ot_3367",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
