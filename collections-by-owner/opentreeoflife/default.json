@@ -14577,6 +14577,14 @@
 "name": "Figure 4",
 "studyID": "ot_3367",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Sun, Y., Liu, W., Chen, J., Li, J., Ye, Y., & Xu, K. (2024). Sequence comparison of the mitochondrial genomes of five caridean shrimps of the infraorder Caridea: phylogenetic implications and divergence time estimation. BMC Genomics, 25(1). https://doi.org/10.1186/s12864-024-10775-4\n",
+"decision": "INCLUDED",
+"name": "Figure 9",
+"studyID": "ot_3369",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
