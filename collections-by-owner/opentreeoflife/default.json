@@ -14585,6 +14585,14 @@
 "name": "Figure 9",
 "studyID": "ot_3369",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Sato, H. (2023). The evolution of ectomycorrhizal symbiosis in the Late Cretaceous is a key driver of explosive diversification in Agaricomycetes. New Phytologist, 241(1), 444\u2013460. Portico. https://doi.org/10.1111/nph.19055\n",
+"decision": "INCLUDED",
+"name": "tree1: Fig. S2: 89-gene Maximum Likelihood tree of Agaricomycetes (RAxML)",
+"studyID": "ot_3371",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
