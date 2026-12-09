@@ -14593,6 +14593,14 @@
 "name": "tree1: Fig. S2: 89-gene Maximum Likelihood tree of Agaricomycetes (RAxML)",
 "studyID": "ot_3371",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Yi, X., & Latch, E. K. (2022). Systematics of the New World bats Eptesicus and Histiotus suggest trans-marine dispersal followed by Neotropical cryptic diversification. Molecular Phylogenetics and Evolution, 175, 107582. https://doi.org/10.1016/j.ympev.2022.107582\n",
+"decision": "INCLUDED",
+"name": "Raxml",
+"studyID": "ot_3372",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
