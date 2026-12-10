@@ -4660,6 +4660,14 @@
 "name": "Fig. 5, MP (Smith, 2003)",
 "studyID": "ot_3374",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "SYEN_12564_Appendix_S5_BEAST_strict_clock.tre (Rossini, 2022)",
+"studyID": "ot_3375",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
