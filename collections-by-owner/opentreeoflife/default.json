@@ -14601,6 +14601,14 @@
 "name": "Raxml",
 "studyID": "ot_3372",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Smith, A. B. T., & Mor\u00f3n, M. A. (2003). Revision and phylogenetic analysis of the Central American endemic genus\n                    <i>Phalangogonia</i>\n                    Burmeister (Coleoptera: Scarabaeidae: Rutelinae: Anoplognathini). Systematic Entomology, 28(3), 323\u2013338. Portico. https://doi.org/10.1046/j.1365-3113.2003.00213.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 5, MP",
+"studyID": "ot_3374",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
