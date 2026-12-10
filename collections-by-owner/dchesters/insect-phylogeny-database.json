@@ -4652,6 +4652,14 @@
 "name": "Lepidoptera_v2.NEWICK.txt (Chesters, 2026)",
 "studyID": "ot_3227",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 5, MP (Smith, 2003)",
+"studyID": "ot_3374",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
