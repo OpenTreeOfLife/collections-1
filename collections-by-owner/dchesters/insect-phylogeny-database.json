@@ -4668,6 +4668,14 @@
 "name": "SYEN_12564_Appendix_S5_BEAST_strict_clock.tre (Rossini, 2022)",
 "studyID": "ot_3375",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "12862_2016_822_MOESM12_ESM.tree (Tarasov, 2016)",
+"studyID": "ot_3376",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
