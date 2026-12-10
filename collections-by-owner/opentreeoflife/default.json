@@ -14609,6 +14609,14 @@
 "name": "Fig. 5, MP",
 "studyID": "ot_3374",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Rossini, M., Grebennikov, V., Merrien, T., Miraldo, A., Viljanen, H., & Tarasov, S. (2022). Paleogene forest fragmentation and out\u2010of\u2010Africa dispersal explain radiation of the Paleotropical dung beetle tribe Epactoidini\n                    <i>trib. nov.</i>\n                    (Coleoptera: Scarabaeinae). Systematic Entomology, 47(4), 655\u2013667. Portico. https://doi.org/10.1111/syen.12564\n",
+"decision": "INCLUDED",
+"name": "SYEN_12564_Appendix_S5_BEAST_strict_clock.tre",
+"studyID": "ot_3375",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
