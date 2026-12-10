@@ -14617,6 +14617,14 @@
 "name": "SYEN_12564_Appendix_S5_BEAST_strict_clock.tre",
 "studyID": "ot_3375",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Tarasov, S., & Dimitrov, D. (2016). Multigene phylogenetic analysis redefines dung beetles relationships and classification (Coleoptera: Scarabaeidae: Scarabaeinae). BMC Evolutionary Biology, 16(1). https://doi.org/10.1186/s12862-016-0822-x\n",
+"decision": "INCLUDED",
+"name": "12862_2016_822_MOESM12_ESM.tree",
+"studyID": "ot_3376",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
