@@ -14625,6 +14625,14 @@
 "name": "12862_2016_822_MOESM12_ESM.tree",
 "studyID": "ot_3376",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Varga, T., Krizs\u00e1n, K., F\u00f6ldi, C., Dima, B., S\u00e1nchez-Garc\u00eda, M., S\u00e1nchez-Ram\u00edrez, S., Sz\u00f6ll\u0151si, G. J., Szark\u00e1ndi, J. G., Papp, V., Albert, L., Andreopoulos, W., Angelini, C., Anton\u00edn, V., Barry, K. W., Bougher, N. L., Buchanan, P., Buyck, B., Bense, V., Catcheside, P., et al. (2019). Megaphylogeny resolves global patterns of mushroom evolution. Nature Ecology &Amp; Evolution, 3(4), 668\u2013678. https://doi.org/10.1038/s41559-019-0834-1\n",
+"decision": "INCLUDED",
+"name": "PhyloBayes_FastDate/tree_original_8.tree2",
+"studyID": "ot_3377",
+"treeID": "tree2"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
