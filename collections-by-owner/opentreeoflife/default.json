@@ -14633,6 +14633,14 @@
 "name": "PhyloBayes_FastDate/tree_original_8.tree2",
 "studyID": "ot_3377",
 "treeID": "tree2"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Ga\u00eblle Auvray, David J. Harris, James E. Richardson, Mark F. Newman, Tiina E. S\u00e4rkinen. Phylogeny and dating of Aframomum (Zingiberaceae). Diversity, Phylogeny, and Evolution in the Monocotyledons., Aarhus University Press, 2010, 87-79343-98-8 978-87-7934-398-6. ",
+"decision": "INCLUDED",
+"name": "Fig. 3: Combined ITS & trnL-F Bayesian tree of Aframomum",
+"studyID": "ot_3076",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
