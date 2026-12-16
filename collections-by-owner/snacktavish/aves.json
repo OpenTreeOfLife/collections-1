@@ -5458,6 +5458,14 @@
 "ot:studyYear": 2017,
 "studyID": "ot_3358",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig2_ASTRAL_BS (Cadena, 2020)",
+"studyID": "ot_3350",
+"treeID": "tree1"
 }
 ],
 "description": "tree collection for Aves synthesis",
