@@ -14681,6 +14681,14 @@
 "name": "Plant_dating.tre",
 "studyID": "ot_3384",
 "treeID": "tree2"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Davis, A. M., & Betancur-R, R. (2017). Widespread ecomorphological convergence in multiple fish families spanning the marine\u2013freshwater interface. Proceedings of the Royal Society B: Biological Sciences, 284(1854), 20170565. https://doi.org/10.1098/rspb.2017.0565\n",
+"decision": "INCLUDED",
+"name": "Terapontoidei_CON_TREE.tre",
+"studyID": "ot_3385",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
