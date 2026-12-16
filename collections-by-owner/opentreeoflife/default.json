@@ -14657,6 +14657,14 @@
 "name": "Pygopodoidea.tre",
 "studyID": "ot_3382",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Scarpetta, S. G., Fisher, R. N., Karin, B. R., Niukula, J. B., Corl, A., Jackman, T. R., & McGuire, J. A. (2025). Iguanas rafted more than 8,000 km from North America to Fiji. Proceedings of the National Academy of Sciences, 122(12). https://doi.org/10.1073/pnas.2318622122\n",
+"decision": "INCLUDED",
+"name": "iguana_RELEC_AHE_UCE_brachydipsocalib_MCCT_10burn_FINAL.tre",
+"studyID": "ot_3383",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
