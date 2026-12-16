@@ -5514,6 +5514,14 @@
 "ot:studyYear": 2020,
 "studyID": "ot_3350",
 "treeID": "tree5"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "FIG2_RAxML_bipartitions.Scytalopus_FINAL (Cadena, 2020)",
+"studyID": "ot_3350",
+"treeID": "tree2"
 }
 ],
 "description": "tree collection for Aves synthesis",
