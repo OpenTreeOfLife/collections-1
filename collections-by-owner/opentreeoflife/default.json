@@ -14665,6 +14665,14 @@
 "name": "iguana_RELEC_AHE_UCE_brachydipsocalib_MCCT_10burn_FINAL.tre",
 "studyID": "ot_3383",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Liang, Y., Yonezawa, T., von Dohlen, C. D., Wei, J., Xu, Y., Valc\u00e1rcel, V., Wen, J., & Ren, Z. (2025). Phylogeny of\n                    <i>Rhus</i>\n                    gall aphids (Hemiptera: Aphididae) reveals an earlier origin than their primary host plants. Systematic Entomology, 50(4), 736\u2013749. Portico. https://doi.org/10.1111/syen.12681\n",
+"decision": "INCLUDED",
+"name": "SCN_speciestree_dating.tre",
+"studyID": "ot_3384",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
