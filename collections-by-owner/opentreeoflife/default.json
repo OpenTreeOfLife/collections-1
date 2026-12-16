@@ -14641,6 +14641,14 @@
 "name": "Fig. 3: Combined ITS & trnL-F Bayesian tree of Aframomum",
 "studyID": "ot_3076",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Benito, J. B., Ober, K. A., Philips, T. K., Orndorff, W., & Niemiller, M. L. (2025). Phylogenomics and biogeography of North American trechine cave beetles (Coleoptera:Carabidae) inferred from ultraconserved elements. Evolution, 79(8), 1622\u20131642. https://doi.org/10.1093/evolut/qpaf103\n",
+"decision": "INCLUDED",
+"name": "BEAST_time-calibrated_maximum_clade_credibility_tree_75_UCE.tree",
+"studyID": "ot_3380",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
