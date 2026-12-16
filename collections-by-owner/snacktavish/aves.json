@@ -5305,6 +5305,14 @@
 "ot:studyYear": 2024,
 "studyID": "ot_2770",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Figure 3 (Soares, 2017)",
+"studyID": "ot_3337",
+"treeID": "tree1"
 }
 ],
 "description": "tree collection for Aves synthesis",
