@@ -14649,6 +14649,14 @@
 "name": "BEAST_time-calibrated_maximum_clade_credibility_tree_75_UCE.tree",
 "studyID": "ot_3380",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Brennan, I. G., & Oliver, P. M. (2017). Mass turnover and recovery dynamics of a diverse Australian continental radiation. Evolution, 71(5), 1352\u20131365. Portico. https://doi.org/10.1111/evo.13207\n",
+"decision": "INCLUDED",
+"name": "Pygopodoidea.tre",
+"studyID": "ot_3382",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
