@@ -14689,6 +14689,14 @@
 "name": "Terapontoidei_CON_TREE.tre",
 "studyID": "ot_3385",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Krah, F.-S., B\u00e4ssler, C., Heibl, C., Soghigian, J., Schaefer, H., & Hibbett, D. S. (2018). Evolutionary dynamics of host specialization in wood-decay fungi. BMC Evolutionary Biology, 18(1). https://doi.org/10.1186/s12862-018-1229-7\n",
+"decision": "INCLUDED",
+"name": "12862_2018_1229_MOESM3_ESM.tre",
+"studyID": "ot_3388",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
