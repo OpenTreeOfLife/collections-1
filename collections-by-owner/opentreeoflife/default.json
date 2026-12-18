@@ -14697,6 +14697,14 @@
 "name": "12862_2018_1229_MOESM3_ESM.tre",
 "studyID": "ot_3388",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Lu, L., Zhao, L., Hu, H., Liu, B., Yang, Y., You, Y., Peng, D., Barrett, R. L., & Chen, Z. (2023). A comprehensive evaluation of flowering plant diversity and conservation priority for national park planning in China. Fundamental Research, 3(6), 939\u2013950. https://doi.org/10.1016/j.fmre.2022.08.008\n",
+"decision": "INCLUDED",
+"name": "time_tree_13_663sp.tre",
+"studyID": "ot_3390",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
