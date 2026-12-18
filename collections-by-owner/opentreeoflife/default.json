@@ -14705,6 +14705,14 @@
 "name": "time_tree_13_663sp.tre",
 "studyID": "ot_3390",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Li, L., L\u00fc, L., Nadler, S. A., Gibson, D. I., Zhang, L.-P., Chen, H.-X., Zhao, W.-T., & Guo, Y.-N. (2018). Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes. Systematic Biology, 67(5), 888\u2013900. https://doi.org/10.1093/sysbio/syy018\n",
+"decision": "INCLUDED",
+"name": "Ascaridoidea_Strategy2_HostEstimation_BD.URLN_tempo.tre",
+"studyID": "ot_3391",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
