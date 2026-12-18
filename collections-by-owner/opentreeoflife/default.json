@@ -14713,6 +14713,14 @@
 "name": "Ascaridoidea_Strategy2_HostEstimation_BD.URLN_tempo.tre",
 "studyID": "ot_3391",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Tims, A. R., Unmack, P. J., & Ho, S. Y. W. (2021). A fossil-calibrated time-tree of all Australian freshwater fishes. Molecular Phylogenetics and Evolution, 161, 107180. https://doi.org/10.1016/j.ympev.2021.107180\n",
+"decision": "INCLUDED",
+"name": "tree 1 of 100_trees_molecular_data_only.nex",
+"studyID": "ot_3392",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
