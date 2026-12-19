@@ -14729,6 +14729,14 @@
 "name": "Fig. 2, BI",
 "studyID": "ot_3389",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from MONTREUIL, O., VILJANEN, H., & MIRALDO, A. (2014). Evolution of the\n                    <scp>M</scp>\n                    alagasy endemic genus\n                    <i>Nanos</i>\n                    <scp>W</scp>\n                    estwood, 1842 (\n                    <scp>C</scp>\n                    oleoptera,\n                    <scp>S</scp>\n                    carabaeidae,\n                    <scp>E</scp>\n                    pilissini). Systematic Entomology, 39(3), 442\u2013459. Portico. https://doi.org/10.1111/syen.12063\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI",
+"studyID": "ot_3393",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
