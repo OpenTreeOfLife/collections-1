@@ -4692,6 +4692,14 @@
 "name": "Fig. 1, BI (MONTREUIL, 2014)",
 "studyID": "ot_3393",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI (Tarasov, 2011)",
+"studyID": "ot_3394",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
