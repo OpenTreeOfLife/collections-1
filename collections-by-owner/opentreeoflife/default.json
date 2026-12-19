@@ -14753,6 +14753,14 @@
 "name": "Fig. 4, BI",
 "studyID": "ot_3395",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Zhou, Y.-L., Caterino, M. S., Ren, D., & \u015alipi\u0144ski, A. (2020). Phylogeny and evolution of Mesozoic and extant lineages of Histeridae (Coleoptera), with discovery of a new subfamily Antigracilinae from the Lower Cretaceous. Cladistics, 36(5), 521\u2013539. Portico. https://doi.org/10.1111/cla.12418\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, ML",
+"studyID": "ot_3396",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
