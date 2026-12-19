@@ -4700,6 +4700,14 @@
 "name": "Fig. 2, BI (Tarasov, 2011)",
 "studyID": "ot_3394",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 4, BI (STR\u00dcMPHER, 2014)",
+"studyID": "ot_3395",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
