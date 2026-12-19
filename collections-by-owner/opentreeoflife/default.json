@@ -14761,6 +14761,14 @@
 "name": "Fig. 1, ML",
 "studyID": "ot_3396",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Lackner, T., Zhang, Y. M., Kindler, C., Motyka, M., & Balke, M. (2023). Saprininae: Phylogeny, biogeography and a new classification of the subfamily (Coleoptera: Histeridae). Systematic Entomology, 49(1), 48\u201371. Portico. https://doi.org/10.1111/syen.12606\n",
+"decision": "INCLUDED",
+"name": "IQTREE_HISTERIDAE_DNA_MORPH.treefile",
+"studyID": "ot_3397",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
