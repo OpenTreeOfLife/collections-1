@@ -14769,6 +14769,14 @@
 "name": "IQTREE_HISTERIDAE_DNA_MORPH.treefile",
 "studyID": "ot_3397",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Ramirez-cruz V., Guzman G., Villalobos-arambula A., Rodriguez-contreras A., Matheny P.B., Sanchez-garcia M., & Guzman-davalos L. 2013. Phylogenetic inference and trait evolution of the psychedelic mushroom genus Psilocybe sensu lato (Agaricales). Botany, 91: 573-591.",
+"decision": "INCLUDED",
+"name": "Fig. 5: Bayesian 50% majority-rule consensus tree (5.8S, nLSU, rpb1)",
+"studyID": "ot_3070",
+"treeID": "Tr103255"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
