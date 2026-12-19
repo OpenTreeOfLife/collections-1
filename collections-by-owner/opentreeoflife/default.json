@@ -14737,6 +14737,14 @@
 "name": "Fig. 1, BI",
 "studyID": "ot_3393",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Tarasov, S. I., & Solodovnikov, A. Y. (2011). Phylogenetic analyses reveal reliable morphological markers to classify mega-diversity in Onthophagini dung beetles (Coleoptera: Scarabaeidae: Scarabaeinae). Cladistics, 27(5), 490\u2013528. https://doi.org/10.1111/j.1096-0031.2011.00351.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI",
+"studyID": "ot_3394",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
