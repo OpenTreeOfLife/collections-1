@@ -14721,6 +14721,14 @@
 "name": "tree 1 of 100_trees_molecular_data_only.nex",
 "studyID": "ot_3392",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Monaghan, M. T., Inward, D. J. G., Hunt, T., & Vogler, A. P. (2007). A molecular phylogenetic analysis of the Scarabaeinae (dung beetles). Molecular Phylogenetics and Evolution, 45(2), 674\u2013692. https://doi.org/10.1016/j.ympev.2007.06.009\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI",
+"studyID": "ot_3389",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
