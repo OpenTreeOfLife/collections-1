@@ -14745,6 +14745,14 @@
 "name": "Fig. 2, BI",
 "studyID": "ot_3394",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from STR\u00dcMPHER, W. P., SOLE, C. L., VILLET, M. H., & SCHOLTZ, C. H. (2014). Phylogeny of the family\n                    <scp>T</scp>\n                    rogidae (\n                    <scp>C</scp>\n                    oleoptera:\n                    <scp>S</scp>\n                    carabaeoidea) inferred from mitochondrial and nuclear ribosomal\n                    <scp>DNA</scp>\n                    sequence data. Systematic Entomology, 39(3), 548\u2013562. Portico. https://doi.org/10.1111/syen.12074\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, BI",
+"studyID": "ot_3395",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
