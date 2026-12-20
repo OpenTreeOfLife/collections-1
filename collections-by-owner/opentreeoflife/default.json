@@ -14777,6 +14777,14 @@
 "name": "Fig. 5: Bayesian 50% majority-rule consensus tree (5.8S, nLSU, rpb1)",
 "studyID": "ot_3070",
 "treeID": "Tr103255"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Lackner, T., Kindler, C., Motyka, M., & Balke, M. (2019). Molecular phylogeny of the Saprininae (Coleoptera: Histeridae): the evolution of psammophily or life in sand. Biological Journal of the Linnean Society, 127(1), 12\u201323. https://doi.org/10.1093/biolinnean/blz011\n",
+"decision": "INCLUDED",
+"name": "Fig. S1",
+"studyID": "ot_3398",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
