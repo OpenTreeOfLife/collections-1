@@ -4748,6 +4748,14 @@
 "name": "Fig. 8A, MP (MINOSHIMA, 2013)",
 "studyID": "ot_3400",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 12, MP (KOMAREK, 2007)",
+"studyID": "ot_3401",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
