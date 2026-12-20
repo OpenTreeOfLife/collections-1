@@ -4740,6 +4740,14 @@
 "name": "Figs. 2-4, BI (ANDREW EDWARD Z. SHORT, 2013)",
 "studyID": "ot_712",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 8A, MP (MINOSHIMA, 2013)",
+"studyID": "ot_3400",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
