@@ -14793,6 +14793,14 @@
 "name": "Fig. 3: RevBayes (maximum likelihood topology, maximum clade credibility branch lengths)",
 "studyID": "ot_3399",
 "treeID": "tree3"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from ANDREW EDWARD Z. SHORT, MARTIN FIK\u00c1\u010cEK, 2013, 'Molecular phylogeny, evolution and classification of the Hydrophilidae (Coleoptera)', Systematic Entomology, vol. 38, no. 4, pp. 723-752",
+"decision": "INCLUDED",
+"name": "Figs. 2-4, BI",
+"studyID": "ot_712",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
