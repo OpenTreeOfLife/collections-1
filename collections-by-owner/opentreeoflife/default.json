@@ -14809,6 +14809,14 @@
 "name": "Fig. 8A, MP",
 "studyID": "ot_3400",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from KOMAREK, A., & BEUTEL, R. G. (2007). Phylogenetic analysis of Anacaenini (Coleoptera: Hydrophilidae: Hydrophilinae) based on morphological characters of adults. Systematic Entomology, 32(2), 205\u2013226. Portico. https://doi.org/10.1111/j.1365-3113.2006.00359.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 12, MP",
+"studyID": "ot_3401",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
