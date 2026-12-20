@@ -4724,6 +4724,14 @@
 "name": "IQTREE_HISTERIDAE_DNA_MORPH.treefile (Lackner, 2023)",
 "studyID": "ot_3397",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S1 (Lackner, 2019)",
+"studyID": "ot_3398",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
