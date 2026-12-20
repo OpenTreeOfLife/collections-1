@@ -14785,6 +14785,14 @@
 "name": "Fig. S1",
 "studyID": "ot_3398",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Piwowarczyk, R., Schneider, A. C., G\u00f3ralski, G., Kwolek, D., Denysenko-Bennett, M., Burda, A., Rura\u017c, K., Joachimiak, A. J., & Pedraja, \u00d3. S. (2021). Phylogeny and historical biogeography analysis support Caucasian and Mediterranean centres of origin of key holoparasitic Orobancheae (Orobanchaceae) lineages. PhytoKeys, 174, 165\u2013194. https://doi.org/10.3897/phytokeys.174.62524\n",
+"decision": "INCLUDED",
+"name": "Fig. 3: RevBayes (maximum likelihood topology, maximum clade credibility branch lengths)",
+"studyID": "ot_3399",
+"treeID": "tree3"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
