@@ -4732,6 +4732,14 @@
 "name": "Fig. S1 (Lackner, 2019)",
 "studyID": "ot_3398",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Figs. 2-4, BI (ANDREW EDWARD Z. SHORT, 2013)",
+"studyID": "ot_712",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
