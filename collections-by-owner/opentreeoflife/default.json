@@ -14801,6 +14801,14 @@
 "name": "Figs. 2-4, BI",
 "studyID": "ot_712",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from MINOSHIMA, Y., HAYASHI, M., KOBAYASHI, N., & YOSHITOMI, H. (2013). Larval morphology and phylogenetic position of\n                    <i>Horelophopsis hanseni</i>\n                    <scp>S</scp>\n                    at\u00f4 et\n                    <scp>Y</scp>\n                    oshitomi (\n                    <scp>C</scp>\n                    oleoptera,\n                    <scp>H</scp>\n                    ydrophilidae,\n                    <scp>H</scp>\n                    orelophopsinae). Systematic Entomology, 38(4), 708\u2013722. Portico. https://doi.org/10.1111/syen.12025\n",
+"decision": "INCLUDED",
+"name": "Fig. 8A, MP",
+"studyID": "ot_3400",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
