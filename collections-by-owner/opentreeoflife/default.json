@@ -14849,6 +14849,14 @@
 "name": "Coleoptera: Ochthebiini (Villastrigo et al. 2018)",
 "studyID": "ot_1632",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from PARK, S.-J., LESCHEN, R. A. B., & AHN, K.-J. (2013). Phylogeny of the\n                    <scp>A</scp>\n                    gathidiini\n                    <scp>W</scp>\n                    estwood (\n                    <scp>C</scp>\n                    oleoptera:\n                    <scp>L</scp>\n                    eiodidae) and implications for classification and contractile morphology. Systematic Entomology, 39(1), 36\u201348. Portico. https://doi.org/10.1111/syen.12034\n",
+"decision": "INCLUDED",
+"name": "Fig. 7, MP",
+"studyID": "ot_3406",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
