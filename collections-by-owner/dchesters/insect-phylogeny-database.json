@@ -4772,6 +4772,14 @@
 "name": "Fig. 1, NJ (Nedoluzhko, 2016)",
 "studyID": "ot_3403",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2, ML (Bilton, 2022)",
+"studyID": "ot_2459",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
