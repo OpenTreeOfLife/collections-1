@@ -4788,6 +4788,14 @@
 "name": "Fig. 2, BI (TRIZZINO, 2012)",
 "studyID": "ot_3404",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Figs. 1+2a (Kilian, 2012)",
+"studyID": "ot_3405",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
