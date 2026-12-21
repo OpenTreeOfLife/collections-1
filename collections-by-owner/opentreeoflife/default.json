@@ -14833,6 +14833,14 @@
 "name": "Fig. 2, ML",
 "studyID": "ot_2459",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from TRIZZINO, M., J\u00c4CH, M. A., AUDISIO, P., ALONSO, R., & RIBERA, I. (2012). A molecular phylogeny of the cosmopolitan hyperdiverse genus\n                    <i>Hydraena</i>\n                    Kugelann (Coleoptera, Hydraenidae). Systematic Entomology, 38(1), 192\u2013208. Portico. https://doi.org/10.1111/j.1365-3113.2012.00654.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI",
+"studyID": "ot_3404",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
