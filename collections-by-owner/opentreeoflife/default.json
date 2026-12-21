@@ -14817,6 +14817,14 @@
 "name": "Fig. 12, MP",
 "studyID": "ot_3401",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from SHORT, A. E. Z., & LIEBHERR, J. K. (2007). Systematics and biology of the endemic water scavenger beetles of Hawaii (Coleoptera: Hydrophilidae, Hydrophilini). Systematic Entomology, 32(4), 601\u2013624. Portico. https://doi.org/10.1111/j.1365-3113.2007.00403.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, MP",
+"studyID": "ot_3402",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
