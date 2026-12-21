@@ -4780,6 +4780,14 @@
 "name": "Fig. 2, ML (Bilton, 2022)",
 "studyID": "ot_2459",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI (TRIZZINO, 2012)",
+"studyID": "ot_3404",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
