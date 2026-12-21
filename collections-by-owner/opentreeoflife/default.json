@@ -14841,6 +14841,14 @@
 "name": "Fig. 2, BI",
 "studyID": "ot_3404",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Adri\u00e1n Villastrigo, Manfred A. J\u00e4ch, Anabela Cardoso, Luis F. Valladares, Ignacio Ribera, 2018, 'A molecular phylogeny of the tribe Ochthebiini (Coleoptera, Hydraenidae, Ochthebiinae)', Systematic Entomology",
+"decision": "INCLUDED",
+"name": "Coleoptera: Ochthebiini (Villastrigo et al. 2018)",
+"studyID": "ot_1632",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
