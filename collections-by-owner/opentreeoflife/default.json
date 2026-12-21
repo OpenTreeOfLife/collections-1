@@ -14825,6 +14825,14 @@
 "name": "Fig. 1, MP",
 "studyID": "ot_3402",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Bilton, D. T., J\u00e4ch, M. A., Ribera, I., & Toussaint, E. F. A. (2022). Minute moss beetles in the Southern Hemisphere: Molecular phylogeny, historical biogeography and habitat shifts (Coleoptera: Hydraenidae). Systematic Entomology, 48(1), 142\u2013162. Portico. https://doi.org/10.1111/syen.12567\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, ML",
+"studyID": "ot_2459",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
