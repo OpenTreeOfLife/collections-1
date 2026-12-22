@@ -14857,6 +14857,14 @@
 "name": "Fig. 7, MP",
 "studyID": "ot_3406",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Polilov A, Ribera I, Yavorskaya M et al. (2019) The phylogeny of Ptiliidae (Coleoptera: Staphylinoidea) \u2013 the smallest beetles and their evolutionary transformations. Arthropod Systematics and Phylogeny, 77, 433-455.\n",
+"decision": "INCLUDED",
+"name": "Fig. 7, ML",
+"studyID": "ot_3409",
+"treeID": "tree3"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
