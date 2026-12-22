@@ -4804,6 +4804,14 @@
 "name": "Fig. 7, MP (PARK, 2013)",
 "studyID": "ot_3406",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 7, ML (Polilov A, 2019)",
+"studyID": "ot_3409",
+"treeID": "tree3"
 }
 ],
 "description": "Insect Phylogeny Database",
