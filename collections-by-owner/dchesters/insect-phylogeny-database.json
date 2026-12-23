@@ -4852,6 +4852,14 @@
 "name": "Fig. S5, ML (OSSWALD, 2013)",
 "studyID": "ot_3414",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 9, MP (KIM, 2015)",
+"studyID": "ot_3415",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
