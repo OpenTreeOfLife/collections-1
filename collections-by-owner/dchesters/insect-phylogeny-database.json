@@ -4844,6 +4844,14 @@
 "name": "Fig. 3, MP (YAMAMOTO, 2017)",
 "studyID": "ot_3413",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S5, ML (OSSWALD, 2013)",
+"studyID": "ot_3414",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
