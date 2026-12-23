@@ -14921,6 +14921,14 @@
 "name": "Fig. S1, ML",
 "studyID": "ot_3417",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Yin, Z.-W., L\u00fc, L., Yamamoto, S., Thayer, M. K., Newton, A. F., & Cai, C.-Y. (2020). Dasycerine rove beetles: Cretaceous diversification, phylogeny and historical biogeography (Coleoptera: Staphylinidae: Dasycerinae). Cladistics, 37(2), 185\u2013210. Portico. https://doi.org/10.1111/cla.12430\n",
+"decision": "INCLUDED",
+"name": "Fig S12, ML",
+"studyID": "ot_3418",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
