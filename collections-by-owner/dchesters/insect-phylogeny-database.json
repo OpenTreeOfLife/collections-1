@@ -4868,6 +4868,14 @@
 "name": "Fig. 7, MP (HANLEY, 2002)",
 "studyID": "ot_3416",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S1, ML (Kim, 2019)",
+"studyID": "ot_3417",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
