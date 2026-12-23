@@ -14873,6 +14873,14 @@
 "name": "Fig. 1, BI",
 "studyID": "ot_3410",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from \u017by\u0142a, D., & Solodovnikov, A. (2019). Multilocus phylogeny defines a new classification of Staphylininae (Coleoptera, Staphylinidae), a rove beetle group with high lineage diversity. Systematic Entomology, 45(1), 114\u2013127. Portico. https://doi.org/10.1111/syen.12382\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI",
+"studyID": "ot_3411",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
