@@ -14897,6 +14897,14 @@
 "name": "Fig. 3, MP",
 "studyID": "ot_3413",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from OSSWALD, J., BACHMANN, L., & GUSAROV, V. I. (2013). Molecular phylogeny of the beetle tribe\n                    <scp>O</scp>\n                    xypodini (\n                    <scp>C</scp>\n                    oleoptera:\n                    <scp>S</scp>\n                    taphylinidae:\n                    <scp>A</scp>\n                    leocharinae). Systematic Entomology, 38(3), 507\u2013522. Portico. https://doi.org/10.1111/syen.12011\n",
+"decision": "INCLUDED",
+"name": "Fig. S5, ML",
+"studyID": "ot_3414",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
