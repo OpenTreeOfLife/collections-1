@@ -14929,6 +14929,14 @@
 "name": "Fig S12, ML",
 "studyID": "ot_3418",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from O\u2019Keefe, S. T. (2002). Revision of the Neotropical genus Leptochromus Motschulsky (Coleoptera: Scydmaenidae). Systematic Entomology, 27(2), 211\u2013234. Portico. https://doi.org/10.1046/j.1365-3113.2002.00179.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 12, MP",
+"studyID": "ot_3419",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
