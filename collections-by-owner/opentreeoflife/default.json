@@ -14905,6 +14905,14 @@
 "name": "Fig. S5, ML",
 "studyID": "ot_3414",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from KIM, Y.-H., & AHN, K.-J. (2015). Phylogeny of the Homalotina (Coleoptera: Staphylinidae: Aleocharinae) based on morphology. Systematic Entomology, 41(2), 323\u2013338. Portico. https://doi.org/10.1111/syen.12153\n",
+"decision": "INCLUDED",
+"name": "Fig. 9, MP",
+"studyID": "ot_3415",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
