@@ -14913,6 +14913,14 @@
 "name": "Fig. 9, MP",
 "studyID": "ot_3415",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Kim, T.-K., Song, J.-H., Thayer, M. K., & Ahn, K.-J. (2019). Molecular phylogeny of Omaliinae (Coleoptera: Staphylinidae) and its implications for evolution of atypically long elytra in rove beetles. Systematic Entomology, 45(1), 20\u201332. Portico. https://doi.org/10.1111/syen.12372\n",
+"decision": "INCLUDED",
+"name": "Fig. S1, ML",
+"studyID": "ot_3417",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
