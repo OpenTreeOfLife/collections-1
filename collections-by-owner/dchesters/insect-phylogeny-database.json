@@ -4836,6 +4836,14 @@
 "name": "Fig. 4, BI (Orlov, 2020)",
 "studyID": "ot_3412",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 3, MP (YAMAMOTO, 2017)",
+"studyID": "ot_3413",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
