@@ -14889,6 +14889,14 @@
 "name": "Fig. 4, BI",
 "studyID": "ot_3412",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from YAMAMOTO, S., & MARUYAMA, M. (2017). Phylogeny of the rove beetle tribe Gymnusini\n                    <b>sensu n.</b>\n                    (Coleoptera: Staphylinidae: Aleocharinae): implications for the early branching events of the subfamily. Systematic Entomology, 43(1), 183\u2013199. Portico. https://doi.org/10.1111/syen.12267\n",
+"decision": "INCLUDED",
+"name": "Fig. 3, MP",
+"studyID": "ot_3413",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
