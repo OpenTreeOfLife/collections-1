@@ -4820,6 +4820,14 @@
 "name": "Fig. 1, BI (Ikeda, 2008)",
 "studyID": "ot_3410",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI (\u017by\u0142a, 2019)",
+"studyID": "ot_3411",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
