@@ -4948,6 +4948,14 @@
 "name": "Fig. 2, BI (CHATZIMANOLIS, 2013)",
 "studyID": "ot_3426",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "FileS4.tnt (Yamamoto, 2021)",
+"studyID": "ot_3427",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
