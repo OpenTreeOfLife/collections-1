@@ -14977,6 +14977,14 @@
 "name": "Fig. 6, MP",
 "studyID": "ot_3425",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from CHATZIMANOLIS, S. (2013). Phylogeny of xanthopygine rove beetles (\n                    <scp>C</scp>\n                    oleoptera) based on six molecular loci. Systematic Entomology, 39(1), 141\u2013149. Portico. https://doi.org/10.1111/syen.12040\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, BI",
+"studyID": "ot_3426",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
