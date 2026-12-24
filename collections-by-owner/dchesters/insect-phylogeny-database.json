@@ -4900,6 +4900,14 @@
 "name": "Fig. 1, MP (JA\u0141OSZY\u0143SKI, 2011)",
 "studyID": "ot_3420",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 3, MP (JA\u0141OSZY\u0143SKI, 2013)",
+"studyID": "ot_3421",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
