@@ -14985,6 +14985,14 @@
 "name": "Fig. 2, BI",
 "studyID": "ot_3426",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Yamamoto, S. (2021). Tachyporinae Revisited: Phylogeny, Evolution, and Higher Classification Based on Morphology, with Recognition of a New Rove Beetle Subfamily (Coleoptera: Staphylinidae). Biology, 10(4), 323. https://doi.org/10.3390/biology10040323\n",
+"decision": "INCLUDED",
+"name": "FileS4.tnt",
+"studyID": "ot_3427",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
