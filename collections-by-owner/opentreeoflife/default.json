@@ -15001,6 +15001,14 @@
 "name": "1-s2.0-S1055790324001611-mmc4.docx",
 "studyID": "ot_3428",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Zhou, F., Zhang, J., Liu, S., Liu, Q., Luo, X., Luo, X., Wang, L., Liu, C., Guo, X., Feng, Y., Sun, D., & Hua, R. (2025). Pseudobaorangia (Boletaceae, Boletales), a new genus for Boletus lakhanpalii. MycoKeys, 119, 281\u2013294. https://doi.org/10.3897/mycokeys.119.144869\n",
+"decision": "INCLUDED",
+"name": "Fig. 1: RAxML ML tree of Pseudobaorangia (LSU, RPB2, TEF1",
+"studyID": "ot_3408",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
