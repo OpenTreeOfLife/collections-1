@@ -14945,6 +14945,14 @@
 "name": "Fig. 1, MP",
 "studyID": "ot_3420",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Ram\u00edrez\u2010Salamanca, J. M., Cornejo, P., & Chani\u2010Posse, M. R. (2023). Early evolution of the megadiverse subtribe Philonthina (Staphylinidae: Staphylininae: Staphylinini) and its Neotropical lineage. Systematic Entomology, 49(1), 28\u201347. Portico. https://doi.org/10.1111/syen.12605\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, ML",
+"studyID": "ot_3422",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
