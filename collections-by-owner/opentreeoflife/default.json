@@ -15017,6 +15017,14 @@
 "name": "Fig. 3, ML",
 "studyID": "ot_3429",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from XIONG, Y., GAO, Y., YIN, W., & LUAN, Y. (2008). Molecular phylogeny of Collembola inferred from ribosomal RNA genes. Molecular Phylogenetics and Evolution, 49(3), 728\u2013735. https://doi.org/10.1016/j.ympev.2008.09.007\n",
+"decision": "INCLUDED",
+"name": "Fig. 3, ML",
+"studyID": "ot_3430",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
