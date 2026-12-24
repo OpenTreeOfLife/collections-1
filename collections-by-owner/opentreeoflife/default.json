@@ -14969,6 +14969,14 @@
 "name": "Fig. 3+4, MP",
 "studyID": "ot_3424",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from CHANI\u2010POSSE, M. (2013). Towards a natural classification of the subtribe Philonthina (Coleoptera: Staphylinidae: Staphylinini): a phylogenetic analysis of the Neotropical genera. Systematic Entomology, 38(2), 390\u2013406. Portico. https://doi.org/10.1111/syen.12003\n",
+"decision": "INCLUDED",
+"name": "Fig. 6, MP",
+"studyID": "ot_3425",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
