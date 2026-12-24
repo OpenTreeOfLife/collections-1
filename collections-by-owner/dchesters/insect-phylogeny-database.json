@@ -4932,6 +4932,14 @@
 "name": "Fig. 3+4, MP (BRUNKE, 2013)",
 "studyID": "ot_3424",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 6, MP (CHANI\u2010POSSE, 2013)",
+"studyID": "ot_3425",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
