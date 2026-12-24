@@ -14993,6 +14993,14 @@
 "name": "FileS4.tnt",
 "studyID": "ot_3427",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from YU, D., DU, S., WEI, X., ZHU, J., DING, Y., HU, F., LIU, M., & ZHANG, F. (2024). Whole-genome-based phylogenetic analyses provide new insights into the evolution of springtails (Hexapoda: Collembola). Molecular Phylogenetics and Evolution, 200, 108169. https://doi.org/10.1016/j.ympev.2024.108169\n",
+"decision": "INCLUDED",
+"name": "1-s2.0-S1055790324001611-mmc4.docx",
+"studyID": "ot_3428",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
