@@ -4916,6 +4916,14 @@
 "name": "Fig. 1, ML (Ram\u00edrez\u2010Salamanca, 2023)",
 "studyID": "ot_3422",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 1, MP (SOLODOVNIKOV, 2009)",
+"studyID": "ot_3423",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
