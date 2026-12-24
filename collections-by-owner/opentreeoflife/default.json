@@ -14953,6 +14953,14 @@
 "name": "Fig. 1, ML",
 "studyID": "ot_3422",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from SOLODOVNIKOV, A., & SCHOMANN, A. (2009). Revised systematics and biogeography of \u2018Quediina\u2019 of sub\u2010Saharan Africa: new phylogenetic insights into the rove beetle tribe Staphylinini (Coleoptera: Staphylinidae). Systematic Entomology, 34(3), 443\u2013466. Portico. https://doi.org/10.1111/j.1365-3113.2008.00468.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, MP",
+"studyID": "ot_3423",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
