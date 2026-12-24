@@ -14961,6 +14961,14 @@
 "name": "Fig. 1, MP",
 "studyID": "ot_3423",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from BRUNKE, A. J., & SOLODOVNIKOV, A. (2013). <i>Alesiella</i>\n                    <scp>gen.n</scp>\n                    . and a newly discovered relict lineage of\n                    <scp>S</scp>\n                    taphylinini (\n                    <scp>C</scp>\n                    oleoptera:\n                    <scp>S</scp>\n                    taphylinidae). Systematic Entomology, 38(4), 689\u2013707. Portico. https://doi.org/10.1111/syen.12021\n",
+"decision": "INCLUDED",
+"name": "Fig. 3+4, MP",
+"studyID": "ot_3424",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
