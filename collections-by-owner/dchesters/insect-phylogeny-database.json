@@ -4972,6 +4972,14 @@
 "name": "Fig. 3, ML (Sun, 2020)",
 "studyID": "ot_3429",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 3, ML (XIONG, 2008)",
+"studyID": "ot_3430",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
