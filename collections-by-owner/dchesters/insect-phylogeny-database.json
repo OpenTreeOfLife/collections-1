@@ -5020,6 +5020,14 @@
 "name": "Fig. 3 left, BI (Zhang, 2015)",
 "studyID": "ot_3435",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S54 (Ding, 2018)",
+"studyID": "ot_3436",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
