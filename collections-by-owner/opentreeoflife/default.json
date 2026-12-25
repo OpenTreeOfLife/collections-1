@@ -15041,6 +15041,14 @@
 "name": "USCO90_abs75_phylobayes_consensus.con.tre",
 "studyID": "ot_3432",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Godeiro, N. N., Bellini, B. C., Ding, N., Xu, C., Ding, Y., & Zhang, F. (2021). A mitogenomic phylogeny of the Entomobryoidea (Collembola): A comparative perspective. Zoologica Scripta, 50(5), 658\u2013666. Portico. https://doi.org/10.1111/zsc.12487\n",
+"decision": "INCLUDED",
+"name": "Fig. S2",
+"studyID": "ot_3433",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
