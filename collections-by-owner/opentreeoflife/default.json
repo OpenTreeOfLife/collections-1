@@ -15025,6 +15025,14 @@
 "name": "Fig. 3, ML",
 "studyID": "ot_3430",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Leo, C., Carapelli, A., Cicconardi, F., Frati, F., & Nardi, F. (2019). Mitochondrial Genome Diversity in Collembola: Phylogeny, Dating and Gene Order. Diversity, 11(9), 169. https://doi.org/10.3390/d11090169\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, BI",
+"studyID": "ot_3431",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
