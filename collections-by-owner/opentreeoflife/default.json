@@ -15089,6 +15089,14 @@
 "name": "Fig. 2, ML",
 "studyID": "ot_3438",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Godeiro, N. N., Pacheco, G., Liu, S., Gioia Cipola, N., Berbel\u2010Filho, W. M., Zhang, F., Gilbert, M. T. P., & Bellini, B. C. (2020). Phylogeny of Neotropical Seirinae (Collembola, Entomobryidae) based on mitochondrial genomes. Zoologica Scripta, 49(3), 329\u2013339. Portico. https://doi.org/10.1111/zsc.12408\n",
+"decision": "INCLUDED",
+"name": "Fig. 4, ML",
+"studyID": "ot_3439",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
