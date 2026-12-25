@@ -15057,6 +15057,14 @@
 "name": "1-s2.0-S1055790313003825-mmc2.nwk",
 "studyID": "ot_3434",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Zhang, F., Sun, D.-D., Yu, D.-Y., & Wang, B.-X. (2015). Molecular phylogeny supports S-chaetae as a key character better than jumping organs and body scales in classification of Entomobryoidea (Collembola). Scientific Reports, 5(1). https://doi.org/10.1038/srep12471\n",
+"decision": "INCLUDED",
+"name": "Fig. 3 left, BI",
+"studyID": "ot_3435",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
