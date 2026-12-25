@@ -15113,6 +15113,14 @@
 "name": "Fig. S4, ML",
 "studyID": "ot_3441",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Naegle, M. A., Mugleston, J. D., Bybee, S. M., & Whiting, M. F. (2016). Reassessing the phylogenetic position of the epizoic earwigs (Insecta: Dermaptera). Molecular Phylogenetics and Evolution, 100, 382\u2013390. https://doi.org/10.1016/j.ympev.2016.03.012\n",
+"decision": "INCLUDED",
+"name": "Fig. S1",
+"studyID": "ot_3443",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
