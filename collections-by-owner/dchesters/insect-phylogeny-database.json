@@ -5028,6 +5028,14 @@
 "name": "Fig. S54 (Ding, 2018)",
 "studyID": "ot_3436",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2, MP (Soto\u2010Adames, 2000)",
+"studyID": "ot_3437",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
