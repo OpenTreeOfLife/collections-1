@@ -5076,6 +5076,14 @@
 "name": "Fig. 2a, ML (Frati, 2000)",
 "studyID": "ot_3442",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S1 (Naegle, 2016)",
+"studyID": "ot_3443",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
