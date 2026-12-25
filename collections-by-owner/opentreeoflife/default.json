@@ -15105,6 +15105,14 @@
 "name": "Fig. 1, ML",
 "studyID": "ot_3440",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from GREENSLADE, P., STEVENS, M. I., TORRICELLI, G., & D\u2019HAESE, C. A. (2010). An ancient Antarctic endemic genus restored: morphological and molecular support for\n                    <i>Gomphiocephalus hodgsoni</i>\n                    (Collembola: Hypogastruridae). Systematic Entomology, 36(2), 223\u2013240. Portico. https://doi.org/10.1111/j.1365-3113.2010.00553.x\n",
+"decision": "INCLUDED",
+"name": "Fig. S4, ML",
+"studyID": "ot_3441",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
