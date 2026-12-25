@@ -15097,6 +15097,14 @@
 "name": "Fig. 4, ML",
 "studyID": "ot_3439",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Xie, Z., Yao, H., Potapov, M., Dong, J., Wu, D., Scheu, S., & Sun, X. (2020). The complete mitochondrial genome of an enigmatic predaceous springtail <i>Metisotoma macnamarai</i> from northeast China. Mitochondrial DNA Part B, 5(1), 506\u2013508. https://doi.org/10.1080/23802359.2019.1704660\n",
+"decision": "INCLUDED",
+"name": "Fig. 1, ML",
+"studyID": "ot_3440",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
