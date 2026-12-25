@@ -5068,6 +5068,14 @@
 "name": "Fig. S4, ML (GREENSLADE, 2010)",
 "studyID": "ot_3441",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2a, ML (Frati, 2000)",
+"studyID": "ot_3442",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
