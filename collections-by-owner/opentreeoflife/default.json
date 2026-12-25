@@ -15065,6 +15065,14 @@
 "name": "Fig. 3 left, BI",
 "studyID": "ot_3435",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Ding, Y.-H., Yu, D.-Y., Guo, W.-B., Li, J.-N., & Zhang, F. (2018). Molecular phylogeny of<i>Entomobrya</i>(Collembola: Entomobryidae) from China: Color pattern groups and multiple origins. Insect Science, 26(3), 587\u2013597. Portico. https://doi.org/10.1111/1744-7917.12559\n",
+"decision": "INCLUDED",
+"name": "Fig. S54",
+"studyID": "ot_3436",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
