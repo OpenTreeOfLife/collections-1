@@ -15081,6 +15081,14 @@
 "name": "Fig. 2, MP",
 "studyID": "ot_3437",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Bellini, B. C., Cipola, N. G., Jantarit, S., da Cunha Santos, N. M., Nilsai, A., Cheng, H.-J., & Godeiro, N. N. (2024). Exploring mitogenomic data to enhance the understanding of Seirinae (Collembola: Entomobryidae) evolution, distribution and taxonomy. Frontiers in Zoology, 21(1). https://doi.org/10.1186/s12983-024-00549-9\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, ML",
+"studyID": "ot_3438",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
