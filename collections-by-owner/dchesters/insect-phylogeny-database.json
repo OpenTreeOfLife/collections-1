@@ -5036,6 +5036,14 @@
 "name": "Fig. 2, MP (Soto\u2010Adames, 2000)",
 "studyID": "ot_3437",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2, ML (Bellini, 2024)",
+"studyID": "ot_3438",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
