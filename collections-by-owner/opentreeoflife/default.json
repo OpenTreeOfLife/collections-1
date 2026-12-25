@@ -15033,6 +15033,14 @@
 "name": "Fig. 1, BI",
 "studyID": "ot_3431",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Yu, D., Ding, Y., Tihelka, E., Cai, C., Hu, F., Liu, M., & Zhang, F. (2022). Phylogenomics of Elongate-Bodied Springtails Reveals Independent Transitions  from Aboveground to Belowground Habitats in Deep Time. Systematic Biology, 71(5), 1023\u20131031. https://doi.org/10.1093/sysbio/syac024\n",
+"decision": "INCLUDED",
+"name": "USCO90_abs75_phylobayes_consensus.con.tre",
+"studyID": "ot_3432",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
