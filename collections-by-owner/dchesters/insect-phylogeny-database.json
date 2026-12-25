@@ -5052,6 +5052,14 @@
 "name": "Fig. 4, ML (Godeiro, 2020)",
 "studyID": "ot_3439",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 1, ML (Xie, 2020)",
+"studyID": "ot_3440",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
