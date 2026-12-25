@@ -4988,6 +4988,14 @@
 "name": "Fig. 1, BI (Leo, 2019)",
 "studyID": "ot_3431",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "USCO90_abs75_phylobayes_consensus.con.tre (Yu, 2022)",
+"studyID": "ot_3432",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
