@@ -15049,6 +15049,14 @@
 "name": "Fig. S2",
 "studyID": "ot_3433",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Zhang, F., Chen, Z., Dong, R.-R., Deharveng, L., Stevens, M. I., Huang, Y.-H., & Zhu, C.-D. (2014). Molecular phylogeny reveals independent origins of body scales in Entomobryidae (Hexapoda: Collembola). Molecular Phylogenetics and Evolution, 70, 231\u2013239. https://doi.org/10.1016/j.ympev.2013.09.024\n",
+"decision": "INCLUDED",
+"name": "1-s2.0-S1055790313003825-mmc2.nwk",
+"studyID": "ot_3434",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
