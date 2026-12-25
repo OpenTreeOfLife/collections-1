@@ -4996,6 +4996,14 @@
 "name": "USCO90_abs75_phylobayes_consensus.con.tre (Yu, 2022)",
 "studyID": "ot_3432",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S2 (Godeiro, 2021)",
+"studyID": "ot_3433",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
