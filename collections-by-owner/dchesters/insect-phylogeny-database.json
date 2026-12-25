@@ -5012,6 +5012,14 @@
 "name": "1-s2.0-S1055790313003825-mmc2.nwk (Zhang, 2014)",
 "studyID": "ot_3434",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 3 left, BI (Zhang, 2015)",
+"studyID": "ot_3435",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
