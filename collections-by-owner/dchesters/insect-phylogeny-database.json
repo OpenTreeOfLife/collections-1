@@ -5092,6 +5092,14 @@
 "name": "Fig. 3, MP (Jarvis, 2004)",
 "studyID": "ot_3444",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. S2, ML (Wipfler, 2020)",
+"studyID": "ot_3445",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
