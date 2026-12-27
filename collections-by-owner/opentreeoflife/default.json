@@ -15145,6 +15145,14 @@
 "name": "Fig. S1, BI",
 "studyID": "ot_3447",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Kunik, A. R., Christopher, M. W., Lemmond, B., Dentinger, B. T. M., Slot, J., Garrett, T. J., & Smith, M. E. (2026). The \u201cdark magic mushroom\u201d co-produces amatoxins and psilocybin. https://doi.org/10.64898/2026.07.17.739257\n",
+"decision": "INCLUDED",
+"name": "Fig. 1: Organismal phylogenies of the genus Galerina and the order Agaricales (ITS, 28S, RPB2)",
+"studyID": "ot_3446",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
