@@ -15129,6 +15129,14 @@
 "name": "Fig. 3, MP",
 "studyID": "ot_3444",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Wipfler, B., Koehler, W., Frandsen, P. B., Donath, A., Liu, S., Machida, R., Misof, B., Peters, R. S., Shimizu, S., Zhou, X., & Simon, S. (2020). Phylogenomics changes our understanding about earwig evolution. Systematic Entomology, 45(3), 516\u2013526. Portico. https://doi.org/10.1111/syen.12420\n",
+"decision": "INCLUDED",
+"name": "Fig. S2, ML",
+"studyID": "ot_3445",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
