@@ -15121,6 +15121,14 @@
 "name": "Fig. S1",
 "studyID": "ot_3443",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Jarvis, K. J., Haas, F., & Whiting, M. F. (2004). Phylogeny of earwigs (Insecta: Dermaptera) based on molecular and morphological evidence: reconsidering the classification of Dermaptera. Systematic Entomology, 30(3), 442\u2013453. Portico. https://doi.org/10.1111/j.1365-3113.2004.00276.x\n",
+"decision": "INCLUDED",
+"name": "Fig. 3, MP",
+"studyID": "ot_3444",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
