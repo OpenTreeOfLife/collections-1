@@ -15137,6 +15137,14 @@
 "name": "Fig. S2, ML",
 "studyID": "ot_3445",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Ko\u010d\u00e1rek, P., Hork\u00e1, I., Bonczek, V., & Kirstov\u00e1, M. (2023). Phylogenetic placement of bizarre karschiellid earwigs. Insect Science, 31(3), 989\u2013992. Portico. https://doi.org/10.1111/1744-7917.13244\n",
+"decision": "INCLUDED",
+"name": "Fig. S1, BI",
+"studyID": "ot_3447",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
