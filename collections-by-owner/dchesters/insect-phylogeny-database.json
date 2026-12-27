@@ -5084,6 +5084,14 @@
 "name": "Fig. S1 (Naegle, 2016)",
 "studyID": "ot_3443",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 3, MP (Jarvis, 2004)",
+"studyID": "ot_3444",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
