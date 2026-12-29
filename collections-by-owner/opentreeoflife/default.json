@@ -15153,6 +15153,14 @@
 "name": "Fig. 1: Organismal phylogenies of the genus Galerina and the order Agaricales (ITS, 28S, RPB2)",
 "studyID": "ot_3446",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Justo A., Vizzini A., Minnis A.M., Menolli jr N., Capelari M., Rodriguez O., Malysheva E., Contu M., Ghignone S., & Hibbett D. 2011. Phylogeny of the Pluteaceae (Agaricales, Basidiomycota): Taxonomy and Character Evolution. Fungal Biology, 115(1): 1-20.",
+"decision": "INCLUDED",
+"name": "Fig. 3: Bayesian multi-locus (nSSU + ITS + nLSU) tree of Pluteaceae (tree1592)",
+"studyID": "pg_829",
+"treeID": "tree1592"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
