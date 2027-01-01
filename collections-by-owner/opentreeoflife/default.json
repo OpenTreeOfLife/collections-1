@@ -15185,6 +15185,14 @@
 "name": "Fig. 6, BI",
 "studyID": "ot_3450",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Ramakodi, M. P., Singh, B., Wells, J. D., Guerrero, F., & Ray, D. A. (2015). A 454 sequencing approach to dipteran mitochondrial genome research. Genomics, 105(1), 53\u201360. https://doi.org/10.1016/j.ygeno.2014.10.014\n",
+"decision": "INCLUDED",
+"name": "Fig. 2b, BI",
+"studyID": "ot_3451",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
