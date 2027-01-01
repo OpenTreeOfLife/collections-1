@@ -5555,7 +5555,7 @@
 },
 {
 "SHA": "",
-"comments": "",
+"comments": "Intentional downgrade",
 "compactRefText": "Burleigh, 2015",
 "decision": "INCLUDED",
 "defaultSortOrder": 392,
@@ -5569,7 +5569,7 @@
 },
 {
 "SHA": "",
-"comments": "",
+"comments": "Intentional downgrade",
 "compactRefText": "Jetz, 2012",
 "decision": "INCLUDED",
 "defaultSortOrder": 393,
