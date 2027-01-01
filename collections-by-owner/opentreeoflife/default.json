@@ -15169,6 +15169,14 @@
 "name": "Fig. 4: ML ITS tree of Pluteus (tree5680)",
 "studyID": "pg_829",
 "treeID": "tree5680"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Kirstov\u00e1, M., Kundrata, R., & Ko\u010d\u00e1rek, P. (2020). Molecular phylogeny and classification of Chelidurella Verhoeff, stat. restit. (Dermaptera: Forficulidae). Insect Systematics &Amp; Evolution, 52(3), 335\u2013371. https://doi.org/10.1163/1876312x-bja10004\n",
+"decision": "INCLUDED",
+"name": "Fig. 2, ML",
+"studyID": "ot_3449",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
