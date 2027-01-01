@@ -15177,6 +15177,14 @@
 "name": "Fig. 2, ML",
 "studyID": "ot_3449",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from Zhang, X., Kang, Z., Mao, M., Li, X., Cameron, S. L., Jong, H. d., Wang, M., & Yang, D. (2016). Comparative Mt Genomics of the Tipuloidea (Diptera: Nematocera: Tipulomorpha) and Its Implications for the Phylogeny of the Tipulomorpha. Plos One, 11(6), e0158167. https://doi.org/10.1371/journal.pone.0158167\n",
+"decision": "INCLUDED",
+"name": "Fig. 6, BI",
+"studyID": "ot_3450",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
