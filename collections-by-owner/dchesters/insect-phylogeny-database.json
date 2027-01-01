@@ -5116,6 +5116,14 @@
 "name": "Fig. 2, ML (Kirstov\u00e1, 2020)",
 "studyID": "ot_3449",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 6, BI (Zhang, 2016)",
+"studyID": "ot_3450",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
