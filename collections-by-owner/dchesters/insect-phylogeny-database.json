@@ -5124,6 +5124,14 @@
 "name": "Fig. 6, BI (Zhang, 2016)",
 "studyID": "ot_3450",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "Fig. 2b, BI (Ramakodi, 2015)",
+"studyID": "ot_3451",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
