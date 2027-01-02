@@ -15193,6 +15193,14 @@
 "name": "Fig. 2b, BI",
 "studyID": "ot_3451",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "Added via API (include_tree_in_synth) from SHIN, S., BAYLESS, K. M., WINTERTON, S. L., DIKOW, T., LESSARD, B. D., YEATES, D. K., WIEGMANN, B. M., & TRAUTWEIN, M. D. (2017). Taxon sampling to address an ancient rapid radiation: a supermatrix phylogeny of early brachyceran flies (Diptera). Systematic Entomology, 43(2), 277\u2013289. Portico. https://doi.org/10.1111/syen.12275\n",
+"decision": "INCLUDED",
+"name": "RAxML_bipartitions.100BT_data_i.tree",
+"studyID": "ot_3452",
+"treeID": "tree1"
 }
 ],
 "description": "Trees for synthesis, but ranked lower than other synthesis collections",
