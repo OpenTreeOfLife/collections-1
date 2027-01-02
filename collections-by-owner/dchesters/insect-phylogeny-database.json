@@ -5132,6 +5132,14 @@
 "name": "Fig. 2b, BI (Ramakodi, 2015)",
 "studyID": "ot_3451",
 "treeID": "tree1"
+},
+{
+"SHA": "",
+"comments": "",
+"decision": "INCLUDED",
+"name": "RAxML_bipartitions.100BT_data_i.tree (SHIN, 2017)",
+"studyID": "ot_3452",
+"treeID": "tree1"
 }
 ],
 "description": "Insect Phylogeny Database",
